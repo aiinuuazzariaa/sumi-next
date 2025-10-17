@@ -1,0 +1,54 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fff8f0;
+  color: #222;
+  margin: 0;
+}
+#app {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(255,140,0,0.12);
+  padding: 32px 24px;
+}
+h1, h2, h3 {
+  color: #ff8000;
+}
+.button, button {
+  background: #ff8000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 16px;
+}
+.button:disabled, button:disabled {
+  background: #ffd6a0;
+  cursor: not-allowed;
+}
+input[type="text"], input[type="password"] {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ff8000;
+  margin-bottom: 16px;
+  width: 100%;
+  font-size: 1rem;
+}
+.question {
+  margin-bottom: 18px;
+}
+.options {
+  display: flex;
+  gap: 32px;
+  margin-top: 8px;
+}
+.options label {
+  cursor: pointer;
+}
+.pie-container {
+  margin-top: 32px;
+  text-align: center;
+}
